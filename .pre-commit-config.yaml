@@ -2,6 +2,9 @@
 default_language_version:
   node: 24.21.0
 
+# packwiz verifies file hashes, so formatters must not change the pack
+exclude: ^pack/
+
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v5.0.0

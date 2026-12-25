@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:wooded_badlands"
+  ],
+  "features": [
+    "geophilic:badlands/cacti"
+  ],
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:dark_forest"
+  ],
+  "features": [
+    "geophilic:forest/rocks",
+    "geophilic:forest/dark/logs",
+    "geophilic:common/moss"
+  ],
+  "step": "vegetal_decoration"
+}

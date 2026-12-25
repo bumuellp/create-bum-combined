@@ -1,0 +1,13 @@
+name = "Create Bum Combined"
+author = "bumuellp"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6a8f5ebc664900840d2af8513f6136baeee7f5f3958e187d90d3c5342c6b2444"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

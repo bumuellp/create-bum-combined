@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:forest"
+  ],
+  "features": [
+    "geophilic:forest/rocks",
+    "geophilic:forest/logs",
+    "geophilic:common/moss"
+  ],
+  "step": "vegetal_decoration"
+}

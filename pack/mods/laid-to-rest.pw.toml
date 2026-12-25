@@ -1,0 +1,13 @@
+name = "Laid to Rest"
+filename = "laidtorest-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vXgzx0n0/versions/zrXFEV4t/laidtorest-neoforge-1.21.1-1.2.0.jar"
+hash-format = "sha512"
+hash = "763a37f80cbe3bdfa6e3f209023e82e79adebe33645ef503d5046cdacfe4fe1e81d94dcfe9408d8072d3a5c1e96836aaee10aa512ce1f94c4bca5c221699a8b1"
+
+[update]
+[update.modrinth]
+mod-id = "vXgzx0n0"
+version = "zrXFEV4t"

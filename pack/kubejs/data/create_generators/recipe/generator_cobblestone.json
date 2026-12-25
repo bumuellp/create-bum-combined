@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 50,
+      "fluid": "minecraft:water"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 50,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "amount": 50,
+      "id": "minecraft:water"
+    },
+    {
+      "amount": 50,
+      "id": "minecraft:lava"
+    }
+  ]
+}

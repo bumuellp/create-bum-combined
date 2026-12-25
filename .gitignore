@@ -6,6 +6,9 @@ npm-debug.log*
 .cache/
 .pre-commit/
 
+# Exported modpacks
+*.mrpack
+
 # OS and Editor files
 .DS_Store
 Thumbs.db

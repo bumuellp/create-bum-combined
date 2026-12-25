@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create:honey"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "minecraft:lava"
+    }
+  ],
+  "results": [
+    {
+      "id": "create:limestone"
+    },
+    {
+      "amount": 250,
+      "id": "create:honey"
+    },
+    {
+      "amount": 250,
+      "id": "minecraft:lava"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:grove"
+  ],
+  "features": [
+    "geophilic:taiga/grove/logs"
+  ],
+  "step": "vegetal_decoration"
+}

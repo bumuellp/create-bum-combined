@@ -1,0 +1,13 @@
+name = "NeoLogin"
+filename = "neologin-1.1.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/eLfGm4qr/versions/7Rz5DVt5/neologin-1.1.2.jar"
+hash-format = "sha512"
+hash = "95cf9a0926ce6f6d49e7e12ebea751e133586511e2a0cfde326be426a594da0e333b435471fa467304371c5c01c09bae1936a8cbe68af37876faa480fc41850b"
+
+[update]
+[update.modrinth]
+mod-id = "eLfGm4qr"
+version = "7Rz5DVt5"
