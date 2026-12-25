@@ -4,6 +4,9 @@ https://modrinth.com/modpack/create-combined
 This pack started as a copy of Create Combined 2.0.0B10. The files in config/
 and kubejs/ come from that version, and so does the original mod selection.
 
+Some of these files originally come from mods and keep the license of their mod.
+They are listed in third-party.txt.
+
 Create Combined is published under the MIT License. Its archive contains no
 license file, so the standard text is reproduced here.
 

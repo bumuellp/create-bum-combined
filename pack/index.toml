@@ -769,94 +769,6 @@ file = "config/streamsreflowing.properties"
 hash = "d5ec739b92a78e963c4a5289453da7798b7caa11a84cc1f6644916192b71bdb5"
 
 [[files]]
-file = "config/streamsreflowing/bank_features/.guide_version"
-hash = "7f6c7f7d318e4df46c87ad2651ca22658a2fc90ddfd66150b8e642d82db205d8"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/.withdrew_2_13_2"
-hash = "47b8a74a89873686ce4c3400289a2fe8cfc7ff7f1f7f25ef4fb781f101aaf9a2"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/GUIDE.md"
-hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/README.md"
-hash = "a83954d7f7b42ec5d3e856c493dfedc51fd9554ed3838533b2a49f28d27ec3b8"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/examples/definition_example.json"
-hash = "913d0599539b99ddc90601fb2cfe3c3583f36176d2543ca45d318f04f11acd16"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/examples/example.json"
-hash = "e9afd621ecc1dd51c5c233446a605bbfa37b69661d3524f0032c3c039d5f19e2"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/examples/riverside_lilies.json"
-hash = "cc31a26072b4cf2266775f1d86ddbca1dcf05d588134ea243faa6c923a4b6350"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/examples/riverside_logs.json"
-hash = "038f07ef49f9b0d452c6e66f856df491493fd920d63a381c4dcf833cbb805096"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/examples/riverside_seagrass.json"
-hash = "bc4f2c2e2894ea2b38d5a3abbf6664a07d87a318adebbc59ddbe6d6e53d3fe38"
-
-[[files]]
-file = "config/streamsreflowing/bank_features/examples/riverside_stumps.json"
-hash = "3fefd4ede5d87fe46e74c19e642fb8ffc90dffee1b8ee255f1ae823a6bcb7178"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/.guide_version"
-hash = "7f6c7f7d318e4df46c87ad2651ca22658a2fc90ddfd66150b8e642d82db205d8"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/GUIDE.md"
-hash = "09e5233e3419cb9f678ba35fcffa560110586b31e8977c83e21735678052e007"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/README.md"
-hash = "cdd74c271d3d3683bc47c64a862165fdc423a2c8a73f85cbae29c511c3b94884"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/01_smallest.json"
-hash = "c897b39830d5e11540769bc27f2cd360a33626b6d4102dc5e303ff9e71012002"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/02_rings_and_sizes.json"
-hash = "bc3e90a8be18e0ddfb197e6599e7effdf63e994ecad72323b95484cd9f3c25b9"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/03_patterns_and_mixes.json"
-hash = "77c4fb388586ed3107ec5489c2b9227fbad8134ba7b020de4913cb55b5493b47"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/04_overrides.json"
-hash = "5576b295ce8c12fd637dbf756e7bc557696d13a6c95a3761df1c449a8aff0e2f"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/05_scenery_on_rings.json"
-hash = "f5f480b631fc4eb4a868f6344a26c4a76ffb40fd8d3516d03f43f6242fa63150"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/06_matching_and_priority.json"
-hash = "9886be881d730d3f5bdab3bbbe0aa77f1dac86e5cfe52b6b70eef7aa5cfca2db"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/07_leave_raw.json"
-hash = "85cdaf4246eb04e356baa25cdb61f0aaad28edbfbf91eecc49cb54b9233cf4c4"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/08_everything.json"
-hash = "1bf10753537e70fc120783705ae0ffe0c7b2145c48ec66f7373aa43d7b09b4df"
-
-[[files]]
-file = "config/streamsreflowing/bank_styles/examples/09_old_2_13_format.json"
-hash = "0d26bd8200a585ac1556d2f91909ee4a9bdb0677aa7457e50dde697b92859e48"
-
-[[files]]
 file = "config/supplementaries-client.toml"
 hash = "02b693a031087bd915c18bdff6a8594dab76c511ebbc1dceee492b15299f2fc8"
 
@@ -1105,42 +1017,6 @@ file = "kubejs/data/create_enchantment_industry/tags/enchantment/printer/deny.js
 hash = "74daf8082f0aaadd07be2c9be5e1593a5aafd649e4a6c99b7514320ba54dd940"
 
 [[files]]
-file = "kubejs/data/create_generators/recipe/generator_basalt.json"
-hash = "0a500ce5672457587114273700ca085598446d7b7163bb78a2601ed65e3b9c92"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_cobblestone.json"
-hash = "29afce88bd6d4658deae918e35595e1fd91c9ff48713e90b88c7a013770e5614"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_cobblestone_8x.json"
-hash = "46ed0318f77a6b472258b9c06ab13cd91434e3edf6e393064cf3b03a7f929886"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_limestone.json"
-hash = "6fa70e92c35f9dda63ecb475332c3306119eff6d6152a903e7ea73df85d70f6b"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_obsidian.json"
-hash = "15d3e2dfa6f13ea7bde635b1ab1817bbf0bb359d1616e9aeac0317e041f7605f"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_obsidian_8x.json"
-hash = "9a6c0c7993214c6b8a517a5f065af133e4cb4b9f9b024a3990ea22c89ecca738"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_scoria.json"
-hash = "22f65b388264bcda347742163f765eb25a195897b7e0b27f99c4a429be90e79e"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_stone.json"
-hash = "e4cd049364652e000e2298e88d474962bd6ac48808a62841cd675be3c581dab2"
-
-[[files]]
-file = "kubejs/data/create_generators/recipe/generator_stone_8x.json"
-hash = "764ed66d4b4623ed0b09e90eb3d47c161539622fd773f79bdaff6bdfa1e864ea"
-
-[[files]]
 file = "kubejs/data/create_radar/recipe/crafting/binoculars.json"
 hash = "126d6f4e3a06a9c31ebb0cf92552ac2ddf6f10a37c71ac18551bf7291e6ead0c"
 
@@ -1153,16 +1029,8 @@ file = "kubejs/data/create_radar/recipe/crafting/radar_filter_item.json"
 hash = "1ac349d541d95834f982591d39deef98c19233872295fea7c098aabe3a6082d8"
 
 [[files]]
-file = "kubejs/data/create_radar/recipe/crafting/radar_jammer.json"
-hash = "7976869ce49978bbb15dd02e24d92de0e8b470264d67eb855ab41bd288991f04"
-
-[[files]]
 file = "kubejs/data/create_radar/recipe/crafting/radar_safe_zone_designator.json"
 hash = "fc9b4685d4a95770598161a50cdca3debe9b442ee2adad9a6203860abea7a392"
-
-[[files]]
-file = "kubejs/data/create_radar/recipe/crafting/radar_warning_reciever.json"
-hash = "72d2e81ab4fddd55ee4bb2e6a20d12011f4c9b855f9aa062e42dd4547796cfe0"
 
 [[files]]
 file = "kubejs/data/create_radar/recipe/crafting/target_filter_item.json"
@@ -1305,6 +1173,10 @@ file = "kubejs/server_scripts/integration/farmersdelight.js"
 hash = "46840b049318c66b5dc9d22a6a9f57a7b1b8652dbab678a7566a1abf026170f2"
 
 [[files]]
+file = "kubejs/server_scripts/integration/stone_generators.js"
+hash = "5608c42a4e3d270bc937f3f9eb922cd7ad11a087a945e11918e43522864c934b"
+
+[[files]]
 file = "kubejs/server_scripts/tuff.js"
 hash = "0966ce636a8b8f5b172f0a92b21bc76531b0700cb5d6ffb262bed5fbb323f150"
 
@@ -1313,8 +1185,32 @@ file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
+file = "licenses/AGPL-3.0.txt"
+hash = "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+
+[[files]]
+file = "licenses/Apache-2.0.txt"
+hash = "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+
+[[files]]
+file = "licenses/GPL-3.0.txt"
+hash = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+
+[[files]]
+file = "licenses/LGPL-3.0.txt"
+hash = "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+
+[[files]]
+file = "licenses/MPL-2.0.txt"
+hash = "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+
+[[files]]
 file = "licenses/create-combined.txt"
-hash = "2a1efafee2998a21a74255c51392d3cd0fcc4a5fc6587a2800f4e74f05d09363"
+hash = "3b217408f6ac4c04ed94488b35667cc872dc855fc9221640c8045ed2d7c16cf1"
+
+[[files]]
+file = "licenses/third-party.txt"
+hash = "bac635a5dc13b965933e121005d11695effa0d7f3d64a73802182126fb619888"
 
 [[files]]
 file = "mods/ae2.pw.toml"
@@ -1469,6 +1365,11 @@ metafile = true
 [[files]]
 file = "mods/create-rustic-structures.pw.toml"
 hash = "ee564898ada12be2660c3ece6a7433f46c13983cb183549310209116cb54742b"
+metafile = true
+
+[[files]]
+file = "mods/create-stone-generators.pw.toml"
+hash = "03618ecf9f2978422867cc0d8ed1809882b841129cd1a0b54eb0e4060ae661ce"
 metafile = true
 
 [[files]]
