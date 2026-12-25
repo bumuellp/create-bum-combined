@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:desert"
+  ],
+  "features": [
+    "geophilic:desert/cacti"
+  ],
+  "step": "vegetal_decoration"
+}

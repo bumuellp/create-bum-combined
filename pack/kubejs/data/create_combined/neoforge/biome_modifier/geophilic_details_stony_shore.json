@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:stony_shore"
+  ],
+  "features": [
+    "geophilic:stony_shore/moss"
+  ],
+  "step": "vegetal_decoration"
+}

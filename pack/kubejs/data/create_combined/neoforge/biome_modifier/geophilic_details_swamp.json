@@ -1,0 +1,11 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:swamp"
+  ],
+  "features": [
+    "geophilic:swamp/logs",
+    "geophilic:common/moss"
+  ],
+  "step": "vegetal_decoration"
+}

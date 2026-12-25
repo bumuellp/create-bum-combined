@@ -1,0 +1,29 @@
+---
+name: Pack
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  index:
+    name: Check packwiz Index
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@v0.0.0-20261014010756-170b22d78595
+
+      - name: Check That the Index Matches the Pack Files
+        working-directory: pack
+        run: |
+          "$(go env GOPATH)/bin/packwiz" refresh
+          git diff --exit-code

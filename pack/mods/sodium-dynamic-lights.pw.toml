@@ -1,0 +1,13 @@
+name = "Sodium Dynamic Lights"
+filename = "sodium_dynamic_lights-2.0.0+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PxQSWIcD/versions/k3rOTzbL/sodium_dynamic_lights-2.0.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "d4930c57927d3ee4361cf2004cfd986900829dc822667d37e4b22238301b2a7fe351498b8ea53dbd205e49c7314ba97ab8d677d729b37a5d70b9d566f2d23f40"
+
+[update]
+[update.modrinth]
+mod-id = "PxQSWIcD"
+version = "k3rOTzbL"

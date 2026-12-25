@@ -1,0 +1,115 @@
+Third-party files in this pack
+==============================
+
+Mods, resource packs and shaders are not part of this repository. packwiz
+downloads them from Modrinth or CurseForge, and their own licenses apply.
+
+The files listed here are part of this repository, but they come from those
+mods. They stay under the license of their mod. The full texts of the standard
+licenses are in this folder, and the MIT License is at the end of this file.
+
+
+Changed copies
+--------------
+
+These files replace the file with the same path in their mod. They were changed
+for Create Combined and are used as published in version 2.0.0B10 (December
+2026).
+
+Create: Connected by Lysine
+  https://modrinth.com/mod/create-connected
+  License: AGPL-3.0-or-later
+  Files:   kubejs/data/create_connected/ (16 loot tables)
+
+Create: Diesel Generators by GeorgeVI
+  https://modrinth.com/mod/create-diesel-generators
+  License: MIT
+  Files:   kubejs/data/createdieselgenerators/ (21 recipes, 1 loot table)
+
+Create: Enchantment Industry by MarbleGateKeeper
+  https://modrinth.com/mod/create-enchantment-industry
+  License: LGPL-3.0-or-later
+  Files:   kubejs/data/create_enchantment_industry/ (1 tag)
+
+Create: Power Loader by Lysine
+  https://modrinth.com/mod/create-power-loader
+  License: MIT
+  Files:   kubejs/assets/create_power_loader/ (2 models)
+
+Create: Radars by Arsenalists of Create
+  https://modrinth.com/mod/create-radars
+  License: Arsenalists-of-Create Source-Available License. It allows modpacks to
+           change the mod through datapacks and KubeJS files.
+           https://github.com/Arsenalists-of-Create/Create-Radar/blob/master/LICENSE
+  Files:   kubejs/data/create_radar/ (5 recipes)
+
+Create Big Cannons by Cannoneers of Create
+  https://modrinth.com/mod/create-big-cannons
+  License: MIT
+  Files:   kubejs/data/createbigcannons/ (1 recipe)
+
+Exposure by mortuusars
+  https://modrinth.com/mod/exposure
+  License: MIT
+  Files:   kubejs/data/create/recipe/sequenced_assembly/ (4 recipes)
+
+Gliders by Jeryn
+  https://modrinth.com/mod/gliders
+  License: GPL-3.0-or-later
+  Files:   kubejs/data/vc_gliders/ (2 recipes, 1 Curios file)
+
+Tide 2 by Lightning64
+  https://modrinth.com/mod/tide
+  License: MPL-2.0
+  Files:   kubejs/data/tide/ (1 loot table)
+
+
+Unchanged copies
+----------------
+
+These files were created by the mods themselves.
+
+Konkrete by Keksuccino
+  https://modrinth.com/mod/konkrete
+  License: Apache-2.0
+  Files:   config/konkrete/locals/ (4 translations)
+
+KubeJS by Lat
+  https://modrinth.com/mod/kubejs
+  License: LGPL-3.0-only
+  Files:   kubejs/README.txt, kubejs/assets/kubejs/ (2 example textures)
+
+YUNG's Better Desert Temples by YUNGNICKYOUNG
+  https://modrinth.com/mod/yungs-better-desert-temples
+  License: LGPL-3.0-only
+  Files:   config/betterdeserttemples/ (2 README files, 2 settings files)
+
+The other files in config/ are settings of the mods. Comments in them belong to
+the authors of the mods.
+
+
+MIT License
+-----------
+
+Create: Diesel Generators: Copyright (c) 2023 George VI
+Create: Power Loader:      Copyright (c) 2025 hlysine
+Create Big Cannons:        Copyright (c) 2022- Cannoneers of Create
+Exposure:                  Copyright (c) 2025 mortuusars
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

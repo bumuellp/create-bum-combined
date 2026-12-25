@@ -1,1 +1,4 @@
 * text=auto eol=lf
+
+# packwiz verifies file hashes, so git must not change line endings here
+pack/** -text
